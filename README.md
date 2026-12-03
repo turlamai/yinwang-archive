@@ -48,6 +48,10 @@ cd yinwang-archive
 ### 2. Install the package
 
 ```bash
+# from the catalog:
+raco pkg install --auto --no-docs yinwang-archive
+
+# or from source:
 raco pkg install --auto --no-docs --link "$(pwd)"
 ```
 
